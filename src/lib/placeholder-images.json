@@ -1,0 +1,100 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-character",
+      "description": "A hyper-realistic, vibrant 3D abstract sculpture",
+      "imageUrl": "https://images.unsplash.com/photo-1628793899683-0127a94341c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2aWJyYW50JTIwM0QlMjBhYnN0cmFjdHxlbnwwfHx8fDE3NjgwNjQwODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vibrant abstract"
+    },
+    {
+      "id": "about-us",
+      "description": "A modern and creative team working in a vibrant office space",
+      "imageUrl": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmVhdGl2ZSUyMHRlYW18ZW58MHx8fHwxNzY4MDYzOTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "creative team"
+    },
+    {
+      "id": "collection-1",
+      "description": "A hyper-realistic 3D render of a colorful, abstract object",
+      "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxMTCUyMGFydCUyMGFic3RyYWN0fGVufDB8fHx8MTc2Nzk4MDU5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ML art"
+    },
+    {
+      "id": "collection-2",
+      "description": "A close-up of a vibrant, textured 3D surface",
+      "imageUrl": "https://images.unsplash.com/photo-1617957743097-0d20aa2ea762?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx2aWJyYW50JTIwZ3JhZGllbnR8ZW58MHx8fHwxNzY4MDQwNDAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vibrant gradient"
+    },
+    {
+      "id": "collection-3",
+      "description": "An explosive and colorful 3D abstract form",
+      "imageUrl": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMHRleHR1cmV8ZW58MHx8fHwxNzY3OTgwNTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful texture"
+    },
+    {
+      "id": "collection-4",
+      "description": "Rain drops on a window",
+      "imageUrl": "https://images.unsplash.com/photo-1530133532239-eda6f53fcf0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3aW5kb3dzfGVufDB8fHx8MTc2ODA2NDYzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rainy window"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Portrait of a vibrant and creative digital artist",
+      "imageUrl": "https://images.unsplash.com/photo-1558532433-258a5a54a2a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhcnRpc3QlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjgwMjE4NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "artist portrait"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "A professional and modern portrait of a tech founder",
+      "imageUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb3VuZGVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY3OTczOTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "founder portrait"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "An engaging portrait of a professional product manager",
+      "imageUrl": "https://images.unsplash.com/photo-1614283233556-f35b7cdd36ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW5hZ2VyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY4MDE3Nzk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "manager portrait"
+    },
+    {
+      "id": "partner-1",
+      "description": "A sleek and modern abstract logo for a partner company",
+      "imageUrl": "https://images.unsplash.com/photo-1760037028517-e5cc6e3ebd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsb2dvJTIwYWJzdHJhY3R8ZW58MHx8fHwxNzY3OTY1NDk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logo abstract"
+    },
+    {
+      "id": "partner-2",
+      "description": "A clean and minimalist logo for a tech partner",
+      "imageUrl": "https://images.unsplash.com/photo-1663813251302-e5d2c7199e86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsb2dvJTIwdGVjaHxlbnwwfHx8fDE3Njc5ODc3NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logo tech"
+    },
+    {
+      "id": "partner-3",
+      "description": "A creative and artistic logo for a design studio partner",
+      "imageUrl": "https://images.unsplash.com/photo-1620912189865-1e8a33da4c5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsb2dvJTIwZGVzaWdufGVufDB8fHx8MTc2ODA0NzQyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logo design"
+    },
+    {
+      "id": "partner-4",
+      "description": "A bold and innovative logo for a partner agency",
+      "imageUrl": "https://images.unsplash.com/photo-1649000808933-1f4aac7cad9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bG9nbyUyMGFnZW5jeXxlbnwwfHx8fDE3NjgwNjQwNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logo agency"
+    },
+    {
+      "id": "partner-5",
+      "description": "A futuristic logo for a startup partner",
+      "imageUrl": "https://images.unsplash.com/photo-1572025442416-e95a1b9aa3f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsb2dvJTIwc3RhcnR1cHxlbnwwfHx8fDE3NjgwNjQwNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logo startup"
+    },
+    {
+      "id": "partner-6",
+      "description": "A dynamic logo for an innovation lab partner",
+      "imageUrl": "https://images.unsplash.com/photo-1761223956849-c6912f2179aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb2dvJTIwaW5ub3ZhdGlvbnxlbnwwfHx8fDE3NjgwNjQwNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logo innovation"
+    },
+    {
+      "id": "dicoding-profile",
+      "description": "Profile picture for Dicoding",
+      "imageUrl": "https://images.unsplash.com/photo-1546567850-8a49d669d37a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxJbmRvbmVzaWElMjBtYW58ZW58MHx8fHwxNzY4MDY0ODUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Indonesian man"
+    }
+  ]
+}
